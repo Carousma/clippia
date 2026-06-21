@@ -24,3 +24,15 @@ export function etiquetaFecha(fechaISO: string, ahora: Date = new Date()): strin
 
   return FORMATO_FECHA_CORTA.format(fecha).replace(".", "");
 }
+
+function conDosCeros(n: number): string {
+  return String(n).padStart(2, "0");
+}
+
+export function paraInputFecha(fechaISO: string): { fecha: string; hora: string } {
+  const fecha = new Date(fechaISO);
+  return {
+    fecha: `${fecha.getFullYear()}-${conDosCeros(fecha.getMonth() + 1)}-${conDosCeros(fecha.getDate())}`,
+    hora: `${conDosCeros(fecha.getHours())}:${conDosCeros(fecha.getMinutes())}`,
+  };
+}
