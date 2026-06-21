@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #10182b;
+  --ink-soft: #1b2440;
+  --ink-line: #2c3656;
+  --paper: #f7f4ec;
+  --paper-dim: #eae6da;
+  --coral: #ff5c39;
+  --coral-deep: #d6431f;
+  --amber: #e8a23d;
+  --sage: #3d7a63;
+  --sage-bright: #5fb596;
+  --muted: #8a8fae;
+  --white: #fffdf8;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-ink-line: var(--ink-line);
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-coral: var(--coral);
+  --color-coral-deep: var(--coral-deep);
+  --color-amber: var(--amber);
+  --color-sage: var(--sage);
+  --color-sage-bright: var(--sage-bright);
+  --color-muted: var(--muted);
+  --color-white: var(--white);
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@keyframes urgency-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 92, 57, 0);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(255, 92, 57, 0.1);
+  }
+}
+
+.animate-urgency-pulse {
+  animation: urgency-pulse 2.2s ease-in-out infinite;
+}
