@@ -65,7 +65,7 @@ export default async function NotificacionesPage() {
         subtitle="Avisos antes de cada entrega, a tu manera"
       />
 
-      <div className="grid grid-cols-[1.4fr_1fr] gap-[22px]">
+      <div className="grid grid-cols-1 gap-[22px] lg:grid-cols-[1.4fr_1fr]">
         <Panel title="Recientes">
           {notificacionesMock.map((notificacion) => (
             <NotifRow key={notificacion.id} notificacion={notificacion} />

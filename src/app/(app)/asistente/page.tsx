@@ -24,8 +24,8 @@ export default function AsistentePage() {
         subtitle="Resuelve dudas usando tus propios compromisos como contexto"
       />
 
-      <div className="grid grid-cols-[1.4fr_1fr] gap-[22px]">
-        <div className="flex h-[560px] flex-col overflow-hidden rounded-2xl border border-ink-line bg-ink-soft">
+      <div className="grid grid-cols-1 gap-[22px] lg:grid-cols-[1.4fr_1fr]">
+        <div className="flex h-[420px] flex-col overflow-hidden rounded-2xl border border-ink-line bg-ink-soft lg:h-[560px]">
           <div className="flex items-center gap-2.5 border-b border-ink-line px-5 py-4">
             <span className="h-2 w-2 rounded-full bg-sage-bright" />
             <div>

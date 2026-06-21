@@ -34,7 +34,7 @@ export default async function DashboardPage() {
         <UserChip />
       </PageHeader>
 
-      <div className="mb-8 grid grid-cols-4 gap-3.5">
+      <div className="mb-8 grid grid-cols-2 gap-3.5 sm:grid-cols-4">
         <StatCard numero={en48Horas} etiqueta="Vencen en 48 horas" tono="urgent" />
         <StatCard numero={estaSemana} etiqueta="Esta semana" tono="warn" />
         <StatCard numero={proximasDosSemanas} etiqueta="Próximas dos semanas" tono="calm" />

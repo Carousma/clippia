@@ -2,6 +2,8 @@ import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { SessionProvider } from "@/lib/session-context";
 import { Sidebar } from "@/components/sidebar";
+import { MobileHeader } from "@/components/mobile-header";
+import { MobileNav } from "@/components/mobile-nav";
 import { obtenerEstadisticasEntregas } from "@/lib/data/compromisos";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
@@ -23,9 +25,13 @@ export default async function AppLayout({ children }: { children: React.ReactNod
 
   return (
     <SessionProvider nombre={perfil.nombre} email={user.email ?? ""}>
-      <div className="flex min-h-screen">
+      <div className="flex min-h-screen flex-col md:flex-row">
+        <MobileHeader />
         <Sidebar entregasATiempo={entregasATiempo} />
-        <main className="mx-auto w-full max-w-[1180px] px-11 py-9">{children}</main>
+        <main className="mx-auto w-full max-w-[1180px] px-4 py-6 pb-20 md:px-11 md:py-9 md:pb-9">
+          {children}
+        </main>
+        <MobileNav />
       </div>
     </SessionProvider>
   );

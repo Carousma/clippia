@@ -23,7 +23,7 @@ export default async function SubirPage() {
         subtitle="Desde un archivo o escribiéndolos a mano"
       />
 
-      <div className="grid grid-cols-[1.1fr_1fr] gap-[22px]">
+      <div className="grid grid-cols-1 gap-[22px] lg:grid-cols-[1.1fr_1fr]">
         <Panel
           title="Subir syllabus o guía"
           description="La IA lee el documento y extrae fechas, títulos y descripciones automáticamente. (Próximamente — todavía no está conectada la IA.)"
@@ -56,7 +56,7 @@ export default async function SubirPage() {
             ))}
           </div>
 
-          <div className="mt-4 flex gap-2.5">
+          <div className="mt-4 flex flex-wrap gap-2.5">
             <Button disabled>
               <IconCheck size={16} />
               Confirmar y guardar
